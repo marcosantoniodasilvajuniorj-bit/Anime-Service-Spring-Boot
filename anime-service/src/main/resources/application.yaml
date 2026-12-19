@@ -1,0 +1,23 @@
+spring:
+  web:
+    error:
+      include-stacktrace: never
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/animeservice?createDatabaseIfNotExist=true
+    username: root
+    password: Meme44551617
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+
+
+logging:
+    level:
+        org:
+            hibernate:
+                SQL: DEBUG
+
+

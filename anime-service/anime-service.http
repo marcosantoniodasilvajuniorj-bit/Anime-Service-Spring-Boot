@@ -1,0 +1,37 @@
+### Criar anime
+POST http://localhost:8080/api/animes
+Content-Type: application/json
+
+{
+  "name": "Fullmetal Alchemist: Brotherhood",
+  "genre": "Aventura e fantasia",
+  "releaseYear": 2009,
+  "studio": "Bones",
+  "episodes": 64,
+  "synopsis": "Dois irmãos procuram a pedra filosofal para recuperar seus corpos."
+}
+
+### Listar animes (paginado)
+GET http://localhost:8080/api/animes?page=0&size=10&sort=name,asc
+
+### Buscar por nome
+GET http://localhost:8080/api/animes/search?name=Fullmetal
+
+### Buscar por ID (altere o ID)
+GET http://localhost:8080/api/animes/1
+
+### Atualizar (altere o ID)
+PUT http://localhost:8080/api/animes/1
+Content-Type: application/json
+
+{
+  "name": "Fullmetal Alchemist",
+  "genre": "Aventura e fantasia",
+  "releaseYear": 2003,
+  "studio": "Bones",
+  "episodes": 51,
+  "synopsis": "Versão original da história dos irmãos Elric."
+}
+
+### Excluir (altere o ID)
+DELETE http://localhost:8080/api/animes/1
